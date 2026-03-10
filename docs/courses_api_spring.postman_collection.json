@@ -1,0 +1,184 @@
+{
+	"info": {
+		"_postman_id": "64471e10-0c33-4dbd-97d7-1d3196ffcdc1",
+		"name": "API Cursos SpringBoot",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "28276793",
+		"_collection_link": "https://bold-comet-875397.postman.co/workspace/My-Workspace~5cf1fced-5983-4924-8f7f-fc6798bc92ee/collection/28276793-64471e10-0c33-4dbd-97d7-1d3196ffcdc1?action=share&source=collection_link&creator=28276793"
+	},
+	"item": [
+		{
+			"name": "Cursos",
+			"item": [
+				{
+					"name": "Create Course",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Spring Security\",\n    \"professor\": \"Maria Souza\",\n    \"category\": \"Backend\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/cursos/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"cursos",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Course",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/cursos/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"cursos",
+								""
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "<value>",
+									"disabled": true
+								},
+								{
+									"key": "category",
+									"value": "<value>",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Modify Course",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Spring Boot Avançado\",\n  \"professor\": \"Carlos Lima\",\n  \"category\": \"Backend Avançado\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/cursos/:id",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"cursos",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Course",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/cursos/:id",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"cursos",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Active Course",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/cursos/:id/active",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"cursos",
+								":id",
+								"active"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": ""
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "localhost:8080",
+			"type": "string"
+		}
+	]
+}
