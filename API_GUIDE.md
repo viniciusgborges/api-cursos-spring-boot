@@ -6,6 +6,18 @@ Complete reference for all available endpoints in the Courses API.
 
 ---
 
+## Swagger UI
+
+The API provides an interactive documentation powered by Swagger UI, available at:
+
+```
+http://localhost:8080/swagger-ui.html
+```
+
+From there you can browse all endpoints, view request/response schemas, and test calls directly in the browser — no additional tooling required.
+
+---
+
 ## Postman Collection
 
 Import the collection into Postman to quickly test all endpoints.

@@ -49,6 +49,18 @@ The API will be available at `http://localhost:8080`.
 
 ---
 
+## Interactive Documentation (Swagger UI)
+
+Once the application is running, access the interactive API documentation at:
+
+```
+http://localhost:8080/swagger-ui.html
+```
+
+The Swagger UI allows you to explore and test all endpoints directly from the browser.
+
+---
+
 ## What you can do
 
 - **Create** courses by providing name, category and professor
